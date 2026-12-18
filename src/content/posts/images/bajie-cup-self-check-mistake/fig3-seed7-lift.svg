@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif">
+  <rect width="860" height="320" fill="#ffffff"/>
+  <text x="30" y="34" font-size="16" fill="#22303f" font-weight="600">同一颗 seed=7，题一升降关节的目标值（米）</text>
+  <g><line x1="200.0" y1="86" x2="200.0" y2="252" stroke="#e3e9f0" stroke-width="1"/><text x="200.0" y="272" font-size="12" fill="#8a99a8" text-anchor="middle">0.0</text><line x1="393.3" y1="86" x2="393.3" y2="252" stroke="#e3e9f0" stroke-width="1"/><text x="393.3" y="272" font-size="12" fill="#8a99a8" text-anchor="middle">0.1</text><line x1="586.7" y1="86" x2="586.7" y2="252" stroke="#e3e9f0" stroke-width="1"/><text x="586.7" y="272" font-size="12" fill="#8a99a8" text-anchor="middle">0.2</text><line x1="780.0" y1="86" x2="780.0" y2="252" stroke="#e3e9f0" stroke-width="1"/><text x="780.0" y="272" font-size="12" fill="#8a99a8" text-anchor="middle">0.3</text></g>
+  <text x="188" y="146" font-size="14" fill="#22303f" text-anchor="end">我们的答案</text><rect x="200" y="118" width="344.7" height="42" fill="#3f6b9e" rx="3"/><text x="554.694" y="146" font-size="15" fill="#22303f" font-weight="600">0.17829</text><text x="188" y="224" font-size="14" fill="#22303f" text-anchor="end">赛方示例</text><rect x="200" y="196" width="473.2" height="42" fill="#d08a2c" rx="3"/><text x="683.2162000000001" y="224" font-size="15" fill="#22303f" font-weight="600">0.244767</text>
+  <line x1="544.7" y1="118" x2="544.7" y2="238" stroke="#3f6b9e" stroke-dasharray="4 4"/>
+  <line x1="673.2" y1="196" x2="673.2" y2="238" stroke="#d08a2c" stroke-dasharray="4 4"/>
+  <line x1="544.7" y1="292" x2="673.2" y2="292" stroke="#5a6b7d"/>
+  <line x1="544.7" y1="286" x2="544.7" y2="298" stroke="#5a6b7d"/>
+  <line x1="673.2" y1="286" x2="673.2" y2="298" stroke="#5a6b7d"/>
+  <text x="609.0" y="308" font-size="13" fill="#5a6b7d" text-anchor="middle">相差 0.066 米</text>
+</svg>
